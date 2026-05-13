@@ -1,0 +1,5 @@
+name: astrbot_plugin_chemguess
+display_name: ChemGuess
+author: CHTNE Chem Club
+description: 猜化学物质游戏
+version: 0.1.0

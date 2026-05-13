@@ -1,0 +1,17 @@
+{
+  "daily_generate": {
+    "description": "是否自动生成每日化学物质",
+    "type": "bool",
+    "default": true
+  },
+  "persona": {
+    "description": "插件使用的人格",
+    "type": "string",
+    "_special": "select_persona"
+  },
+    "provider": {
+    "description": "生成每日化学物质使用的LLM",
+    "type": "string",
+    "_special": "select_provider"
+  }
+}
